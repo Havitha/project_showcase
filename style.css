@@ -1,0 +1,88 @@
+/* General */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+h1, h2, h3 { color: black; }
+
+/* Header */
+header {
+  background: green;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 10px;
+}
+header .brand {
+  font-weight: bold;
+  font-size: 20px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 15px;
+}
+nav a:hover { text-decoration: underline; }
+
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  padding: 5px 5px;
+}
+.hero-text h1 { font-size: 32px; margin: 5px;; }
+.hero-text p {
+   font-size: 18px; color:brown ; }
+.image img {
+  width: 300px;
+  display: flex;
+  border-radius: 120px;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+/* Sections */
+section {
+  padding: 5px 5px;
+}
+.grid {
+  display: flex;
+  gap: 10px;
+}
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  flex: 1;
+}
+
+/* Awards list */
+ul { padding-left: 20px; }
+
+/* Contact form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+input, textarea, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  background: #6a1b9a;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
